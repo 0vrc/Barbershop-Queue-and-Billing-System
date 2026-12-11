@@ -2,6 +2,8 @@
 
 A C# console application for managing a multi-branch barbershop: the walk-in queue, billing, payments and records. All data is saved to local JSON files, so no database is needed.
 
+![image_alt](https://github.com/0vrc/Barbershop-Queue-and-Billing-System/blob/866d04b73961b78c2c8a588adb3c08a4bd45afaa/welcome_dashboard.png)
+
 ## Features
 - Role-based login: Owner, Branch Manager, Receptionist, Cashier, Barber and Customer
 - Queue management with automatic barber assignment and wait-time estimates
