@@ -16,13 +16,10 @@ A C# console application for managing a multi-branch barbershop: the walk-in que
 - System.Text.Json for file storage
 
 ## Getting Started
-1. Install the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
-2. Clone the repository and open `barbershop.slnx` in Visual Studio, or run:
-   ```
-   cd barbershop
-   dotnet run
-   ```
-3. On the first launch, create the Business Owner account. You can then load the demo data (3 branches with staff and sample sales). Every demo account uses the password `demo123`.
+1. Install the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and Visual Studio
+2. Clone the repository and open `barbershop.slnx` in Visual Studio
+3. Open `Program.cs` and press **F5** to launch
+4. On the first launch, create the Business Owner account. You can then load the demo data (3 branches with staff and sample sales). Every demo account uses the password `demo123`.
 
 ## Project Structure
 ```
