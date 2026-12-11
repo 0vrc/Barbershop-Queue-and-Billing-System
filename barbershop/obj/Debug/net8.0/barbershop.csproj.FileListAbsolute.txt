@@ -1,0 +1,17 @@
+C:\Users\vanrave\source\repos\barbershop\barbershop\bin\Debug\net8.0\barbershop.exe
+C:\Users\vanrave\source\repos\barbershop\barbershop\bin\Debug\net8.0\barbershop.deps.json
+C:\Users\vanrave\source\repos\barbershop\barbershop\bin\Debug\net8.0\barbershop.runtimeconfig.json
+C:\Users\vanrave\source\repos\barbershop\barbershop\bin\Debug\net8.0\barbershop.dll
+C:\Users\vanrave\source\repos\barbershop\barbershop\bin\Debug\net8.0\barbershop.pdb
+C:\Users\vanrave\source\repos\barbershop\barbershop\bin\Debug\net8.0\Spectre.Console.dll
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.csproj.AssemblyReference.cache
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.AssemblyInfoInputs.cache
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.AssemblyInfo.cs
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.csproj.CoreCompileInputs.cache
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.csproj.Up2Date
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.dll
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\refint\barbershop.dll
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.pdb
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\barbershop.genruntimeconfig.cache
+C:\Users\vanrave\source\repos\barbershop\barbershop\obj\Debug\net8.0\ref\barbershop.dll
