@@ -1,0 +1,24 @@
+﻿============================================
+        BARBERSHOP MANAGEMENT SYSTEM        
+              CITU BARBERSHOP               
+           Bacalso Ave, Cebu City           
+            TRANSACTION RECEIPT             
+============================================
+Transaction: TXN-00061
+Date: Dec 11, 2026 11:48 AM
+Customer: kristof red
+Barber: Alex Ramos
+--------------------------------------------
+Classic / Regular Cut                ₱150.00
+--------------------------------------------
+TOTAL                                ₱150.00
+
+Payment: CASH
+Received:                            ₱150.00
+Change:                                ₱0.00
+
+Payment Status: PAID
+
+          Thank you for visiting!           
+    Not a BIR official receipt/invoice.     
+============================================
